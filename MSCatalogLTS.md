@@ -1,5 +1,7 @@
 ---
-**MSCatalogLTS** is a long-term support PowerShell module for searching and downloading updates from [[Microsoft Update Catalog](https://www.catalog.update.microsoft.com/)](https://www.catalog.update.microsoft.com).  
+**MSCatalogLTS** is a long-term support PowerShell module for searching and downloading updates from 
+ [[Microsoft Update Catalog](https://www.catalog.update.microsoft.com/)].
+
 It is cross-platform and runs on both Desktop and Core versions of PowerShell.
 
 [![psgallery](https://img.shields.io/powershellgallery/v/mscataloglts?style=flat-square&logo=powershell)](https://www.powershellgallery.com/packages/MSCatalogLTS)
