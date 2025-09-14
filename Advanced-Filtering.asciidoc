@@ -1,0 +1,31 @@
+``` powershell
+Get-MSCatalogUpdate
+
+-Search                 Search query for Microsoft Update Catalog (required in 'Search' set)
+-AllPages               Retrieve results across all catalog pages (up to 1000 hits)
+-Architecture           Allows filtering updates by architecture (all, x64, x86, arm64)
+-IncludePreview         Includes or excludes preview updates
+-IncludeDynamic         Includes or excludes dynamic updates
+-Strict                 Get results which only contain the exact search term
+-ExcludeFramework       Hide .NET Framework updates from cumulative update results
+-GetFramework           Only show .NET Framework updates
+-OperatingSystem        OS to search updates for (required in 'OS' set)
+-Version                OS version or release (e.g., 22H2, 1803)
+-FromDate               Filter updates from this date
+-ToDate                 Filter updates until this date
+-LastDays               Filter updates from the last N days
+-MinSize                Filter updates with minimum size
+-MaxSize                Filter updates with maximum size
+-SizeUnit               Unit for size filtering (MB, GB)
+-UpdateType             Filter by update type (e.g., Security Updates, Cumulative Updates)
+-SortBy                 Sort results by Date, Size, Title, Classification, or Product
+-Descending             Sort results in descending order
+-Format                 Output format (Default, CSV, JSON, XML)
+-Properties             Select specific properties to display
+-IncludeFileNames       Include file names in the results
+
+Save-MSCatalogUpdate
+
+-DownloadAll            Multiple download links associated with a single update
+
+```
