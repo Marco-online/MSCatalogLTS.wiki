@@ -139,5 +139,3 @@ Save-MSCatalogUpdate
 ```
 
 ---
-
-Paste this directly into your GitHub Wiki Home page and you're good to go. Let me know if you want help building subpages or navigation links next!
