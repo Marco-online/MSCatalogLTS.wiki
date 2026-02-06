@@ -66,7 +66,7 @@ Use `Save-MSCatalogUpdate` to download update files.
 
 ```
 $update = Get-MSCatalogUpdate -Search "Cumulative Update for Windows 11 Version 24H2 for x64" -Strict -LastDays 60 -Descending | Select-Object -First 1
-Save-[MSCatalog](https://github.com/ryan-jan/MSCatalog)Update -Update $update -Destination ".\" -DownloadAll
+Save-MSCatalogUpdate -Update $update -Destination ".\" -DownloadAll
 ```
 
 Or use a one-liner:
