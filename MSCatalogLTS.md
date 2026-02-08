@@ -39,8 +39,12 @@ Get-MSCatalogUpdate -Search "Windows 11 24H2" -AllPages
 # Smart search - automatically uses strict matching for Windows searches
 Get-MSCatalogUpdate -Search "Windows Server 2022"
 
-# Filter by architecture
+# Filter by architecture for the best results
 Get-MSCatalogUpdate -Search "Windows 11 24H2 x64"
+
+# Alternative: specify the architecture using the `-Architecture` parameter:
+Get-MSCatalogUpdate -Search "Windows 11 24H2" -Architecture x64
+
 ```
 
 ---
