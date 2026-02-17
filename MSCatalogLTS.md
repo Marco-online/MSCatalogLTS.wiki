@@ -366,18 +366,18 @@ Get-MSCatalogUpdate -Search "Windows Server 2022" -ExportJson "updates.json" -Ap
 | `-IsExtendedStable` | Switch | Include Microsoft Edge Extended Stable channel |
 | `-IsDev` | Switch | Include Microsoft Edge Dev channel |
 | `-LastDays` | Int | Filter updates from the last N days |
-| `-FromDate` | DateTime | Filter updates from this date |
+| `-Date` | DateTime | Filter updates to this date |
 | `-ToDate` | DateTime | Filter updates until this date |
 | `-MinSize` | Double | Filter updates with minimum size |
 | `-MaxSize` | Double | Filter updates with maximum size |
 | `-SizeUnit` | String | Unit for size filtering: MB, GB (Default: MB) |
 | `-OperatingSystem` | String | OS to search for: Windows 11, Windows 10, Windows Server |
 | `-Version` | String | OS version/release (e.g., 22H2, 1809, 2019) |
-| `-UpdateType` | String[] | Filter by type: Security Updates, Cumulative Updates, etc. |
+| `-UpdateType` | String | Filter by type: Security Updates, Cumulative Updates, etc. |
 | `-SortBy` | String | Sort by: Date, Size, Title, Classification, Product |
 | `-Strict` | Switch | Use exact phrase matching for search |
 | `-Format` | String | Output format: Default, CSV, JSON, XML |
-| `-Properties` | String[] | Select specific properties to display |
+| `-Properties` | String | Select specific properties to display |
 | `-ExportJson` | String | Export results to JSON file |
 | `-ExportCsv` | String | Export results to CSV file |
 | `-ExportXml` | String | Export results to XML file |
