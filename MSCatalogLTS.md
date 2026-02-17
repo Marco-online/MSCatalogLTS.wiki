@@ -366,7 +366,8 @@ Get-MSCatalogUpdate -Search "Windows Server 2022" -ExportJson "updates.json" -Ap
 | `-IsExtendedStable` | Switch | Include Microsoft Edge Extended Stable channel |
 | `-IsDev` | Switch | Include Microsoft Edge Dev channel |
 | `-LastDays` | Int | Filter updates from the last N days |
-| `-Date` | DateTime | Filter updates to this date |
+| `-Date` | DateTime | Filter updates of this date |
+| `-FromDate` | DateTime | Filter updates from this date |
 | `-ToDate` | DateTime | Filter updates until this date |
 | `-MinSize` | Double | Filter updates with minimum size |
 | `-MaxSize` | Double | Filter updates with maximum size |
