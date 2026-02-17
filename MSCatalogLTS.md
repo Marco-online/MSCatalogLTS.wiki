@@ -389,7 +389,7 @@ Get-MSCatalogUpdate -Search "Windows Server 2022" -ExportJson "updates.json" -Ap
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `-Update` | MSCatalogUpdate | Single update object from Get-MSCatalogUpdate |
-| `-Guid` | String[] | One or more update GUIDs |
+| `-Guid` | String | One or more update GUIDs |
 | `-Destination` | String | Directory path to save downloaded files |
 | `-DownloadAll` | Switch | Download all files associated with the update |
 
@@ -397,7 +397,7 @@ Get-MSCatalogUpdate -Search "Windows Server 2022" -ExportJson "updates.json" -Ap
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `-Update` | MSCatalogUpdate[] | Update objects to export |
+| `-Update` | MSCatalogUpdate | Update objects to export |
 | `-WorksheetName` | String | Name of the Excel worksheet |
 | `-Destination` | String | Path to save the Excel file |
 
